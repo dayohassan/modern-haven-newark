@@ -172,7 +172,7 @@
     <div>
       <div class="eyebrow">Book your stay</div>
       <h2>Choose your dates, then book where you prefer</h2>
-      <p style="color:var(--muted)">Pick your dates and number of guests. Each button opens this home on that platform with your dates filled in. You confirm and pay there, with that platform's guest protection.</p>
+      <p style="color:var(--muted)">Pick your dates and number of guests. Each button opens this home on that platform with your dates filled in. You confirm and pay there, with that platform's guest protection. Short and extended stays are welcome on all three.</p>
       <div class="form" role="group" aria-label="Trip details">
         <div><label for="ci">Check-in</label><input type="date" id="ci"></div>
         <div><label for="co">Check-out</label><input type="date" id="co"></div>
@@ -183,18 +183,18 @@
     </div>
     <div class="platforms">
       <div class="pcard" id="p-airbnb">
-        <h3>Airbnb <span class="tag">Best for your dates</span></h3>
-        <p>Short stays and weekends · ★ 4.91 from guest reviews</p>
+        <h3>Airbnb</h3>
+        <p>Short &amp; extended stays · ★ 4.91 from guest reviews</p>
         <a class="btn b-airbnb" id="l-airbnb" target="_blank" rel="noopener" href="https://www.airbnb.com/rooms/1547208645586471278">Book on Airbnb ↗</a>
       </div>
       <div class="pcard" id="p-vrbo">
-        <h3>Vrbo <span class="tag">Best for your dates</span></h3>
-        <p>Family trips and short stays · 10/10 Exceptional, 13 reviews</p>
+        <h3>Vrbo</h3>
+        <p>Short &amp; extended stays · 10/10 Exceptional, 13 reviews</p>
         <a class="btn b-vrbo" id="l-vrbo" target="_blank" rel="noopener" href="https://www.vrbo.com/5101882">Book on Vrbo ↗</a>
       </div>
       <div class="pcard" id="p-ff">
-        <h3>Furnished Finder <span class="tag">Best for your dates</span></h3>
-        <p>Stays of 1 month or more · from $4,000/month, utilities included</p>
+        <h3>Furnished Finder</h3>
+        <p>Short &amp; extended stays · monthly from $4,000, utilities included</p>
         <a class="btn b-ff" id="l-ff" target="_blank" rel="noopener" href="https://www.furnishedfinder.com/property/964339_1">Book on Furnished Finder ↗</a>
       </div>
       <p class="fine">Prices, fees and availability are set on each platform. Furnished Finder opens the listing without dates; pick them there.</p>
@@ -288,7 +288,7 @@
       <li>No smoking, no pets, no parties or events</li>
       <li>Before leaving: strip used beds, gather towels, take out the trash</li>
       <li>Turn off lights, lock the doors and return the keys</li>
-      <li>Monthly stays (Furnished Finder): 1-month minimum, utilities included</li>
+      <li>Short and extended stays welcome; monthly rates include utilities</li>
     </ul>
   </div>
 </section>
@@ -363,10 +363,8 @@ function update(){
   document.getElementById("l-airbnb").href = air;
   document.getElementById("l-vrbo").href = vr;
   document.getElementById("nights").textContent = valid
-    ? `${nights} night${nights > 1 ? "s" : ""} · ${n} guest${n > 1 ? "s" : ""}` + (nights >= 30 ? " · a monthly stay: Furnished Finder is usually the best value" : "")
+    ? `${nights} night${nights > 1 ? "s" : ""} · ${n} guest${n > 1 ? "s" : ""}`
     : (a && b ? "Check-out must be after check-in." : "");
-  ["p-airbnb", "p-vrbo", "p-ff"].forEach(id => document.getElementById(id).classList.remove("recommended"));
-  if (valid) document.getElementById(nights >= 30 ? "p-ff" : "p-airbnb").classList.add("recommended");
 }
 [ci, co, g].forEach(el => el.addEventListener("change", update));
 update();
