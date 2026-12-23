@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modern Haven Newark · Stylish 3BR near EWR Airport & NYC</title>
+<meta name="description" content="Stylish 3-bedroom, 2-bath apartment in Newark, NJ. 7 minutes from Newark Liberty Airport, 10 minutes from Newark Penn Station. Book on Airbnb, Vrbo or Furnished Finder.">
+<meta property="og:title" content="Modern Haven Newark · Stylish 3BR near EWR & NYC">
+<meta property="og:description" content="3 bedrooms · 2 baths · sleeps 6 · 7 min to EWR. Rated 4.91 on Airbnb.">
+<meta property="og:image" content="photos/photo-01.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1d2321; --muted:#5f6b66; --line:#e4e1da; --bg:#faf8f4; --card:#fff;
+    --accent:#2f5d50; --accent-ink:#fff; --gold:#c08a3e;
+    --airbnb:#ff385c; --vrbo:#1e3f8f; --ff:#0e7c66;
+    --r:14px; --max:1120px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.15;margin:0 0 .5em}
+  h2{font-size:clamp(1.6rem,3vw,2.2rem)}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+  section{padding:64px 0}
+  .eyebrow{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:10px}
+
+  /* nav */
+  header.nav{position:sticky;top:0;z-index:20;background:rgba(250,248,244,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
+  .brand{font-family:Fraunces,serif;font-weight:600;font-size:1.2rem;text-decoration:none}
+  .nav nav a{margin-left:22px;text-decoration:none;font-size:.95rem;color:var(--muted)}
+  .nav nav a:hover{color:var(--ink)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px;border-radius:999px;border:0;font:600 .95rem Inter,sans-serif;text-decoration:none;cursor:pointer;transition:transform .15s, box-shadow .15s}
+  .btn:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,.12)}
+  .btn-primary{background:var(--accent);color:var(--accent-ink)}
+  .nav .btn{padding:9px 16px;margin-left:22px}
+  @media (max-width:760px){.nav nav a:not(.btn){display:none}}
+
+  /* hero */
+  .hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;color:#fff;padding:0}
+  .hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 30%,rgba(0,0,0,.65))}
+  .hero .wrap{position:relative;z-index:1;padding-bottom:56px;width:100%}
+  .hero h1{font-size:clamp(2.1rem,5.5vw,3.8rem);max-width:15ch}
+  .hero p{font-size:1.1rem;max-width:52ch;opacity:.95;margin:0 0 22px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+  .chip{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);backdrop-filter:blur(4px);padding:6px 12px;border-radius:999px;font-size:.88rem}
+  .rating{display:inline-flex;align-items:center;gap:6px;font-weight:600}
+  .rating .star{color:#ffd166}
+
+  /* booking */
+  #book{background:var(--card);border-bottom:1px solid var(--line)}
+  .book-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:40px;align-items:start}
+  @media (max-width:880px){.book-grid{grid-template-columns:1fr}}
+  .form{display:grid;grid-template-columns:1fr 1fr 110px;gap:12px;background:var(--bg);border:1px solid var(--line);border-radius:var(--r);padding:16px}
+  @media (max-width:520px){.form{grid-template-columns:1fr 1fr}.form .guests{grid-column:1/-1}}
+  label{font-size:.78rem;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;display:block;margin-bottom:4px}
+  input,select{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:10px;font:500 1rem Inter,sans-serif;background:#fff;color:var(--ink)}
+  .nights{grid-column:1/-1;font-size:.92rem;color:var(--muted);min-height:1.4em}
+  .platforms{display:grid;gap:14px}
+  .pcard{display:grid;grid-template-columns:1fr auto;gap:6px 16px;align-items:center;padding:18px 20px;border:1px solid var(--line);border-radius:var(--r);background:#fff;transition:border-color .2s, box-shadow .2s}
+  .pcard.recommended{border-color:var(--accent);box-shadow:0 0 0 3px rgba(47,93,80,.12)}
+  .pcard h3{font-family:Inter,sans-serif;font-size:1.05rem;margin:0;display:flex;align-items:center;gap:8px}
+  .pcard p{margin:0;color:var(--muted);font-size:.92rem;grid-column:1}
+  .pcard .btn{grid-row:1/3;grid-column:2;color:#fff;white-space:nowrap}
+  .tag{font:600 .7rem Inter,sans-serif;text-transform:uppercase;letter-spacing:.08em;background:var(--accent);color:#fff;padding:3px 8px;border-radius:999px;display:none}
+  .pcard.recommended .tag{display:inline-block}
+  .b-airbnb{background:var(--airbnb)} .b-vrbo{background:var(--vrbo)} .b-ff{background:var(--ff)}
+  @media (max-width:520px){.pcard{grid-template-columns:1fr}.pcard .btn{grid-row:auto;grid-column:1;margin-top:8px}}
+  .fine{font-size:.85rem;color:var(--muted);margin-top:14px}
+
+  /* gallery */
+  .gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:200px;gap:10px}
+  .gallery button{padding:0;border:0;border-radius:10px;overflow:hidden;cursor:zoom-in;background:#ddd}
+  .gallery img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+  .gallery button:hover img{transform:scale(1.04)}
+  .gallery button:first-child{grid-column:span 2;grid-row:span 2}
+  @media (max-width:760px){.gallery{grid-template-columns:repeat(2,1fr);grid-auto-rows:150px}}
+  .lightbox{position:fixed;inset:0;background:rgba(10,12,11,.94);display:none;align-items:center;justify-content:center;z-index:50}
+  .lightbox.open{display:flex}
+  .lightbox img{max-height:86vh;max-width:92vw;border-radius:8px}
+  .lb-btn{position:absolute;background:rgba(255,255,255,.12);color:#fff;border:0;width:48px;height:48px;border-radius:50%;font-size:1.5rem;cursor:pointer}
+  .lb-prev{left:16px}.lb-next{right:16px}.lb-close{top:16px;right:16px}
+  .lb-count{position:absolute;bottom:18px;color:#fff;opacity:.8;font-size:.9rem}
+
+  /* about */
+  .two{display:grid;grid-template-columns:1.3fr 1fr;gap:48px}
+  @media (max-width:880px){.two{grid-template-columns:1fr}}
+  .facts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:24px 0}
+  .fact{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:14px;text-align:center}
+  .fact b{display:block;font-family:Fraunces,serif;font-size:1.6rem}
+  .fact span{font-size:.85rem;color:var(--muted)}
+  @media (max-width:520px){.facts{grid-template-columns:repeat(2,1fr)}}
+  .beds{list-style:none;padding:0;margin:0}
+  .beds li{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line)}
+  .beds li span{color:var(--muted)}
+
+  .amen{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px 24px;list-style:none;padding:0;margin:0}
+  .amen li{padding:10px 0;border-bottom:1px solid var(--line);display:flex;gap:10px;align-items:center}
+  .amen li::before{content:"✓";color:var(--accent);font-weight:700}
+
+  /* location */
+  .loc{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  @media (max-width:760px){.loc{grid-template-columns:1fr}}
+  .loc div{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:20px}
+  .loc b{font-family:Fraunces,serif;font-size:1.8rem;display:block}
+
+  /* reviews */
+  .reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  @media (max-width:880px){.reviews{grid-template-columns:1fr}}
+  blockquote{margin:0;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px}
+  blockquote p{margin:0 0 12px}
+  blockquote footer{font-size:.88rem;color:var(--muted)}
+  .stars{color:var(--gold);letter-spacing:2px}
+
+  .rules{columns:2;column-gap:40px;padding-left:18px}
+  @media (max-width:760px){.rules{columns:1}}
+  .rules li{margin-bottom:8px;break-inside:avoid}
+
+  .cta{background:var(--accent);color:#fff;text-align:center;border-radius:20px;padding:48px 24px}
+  .cta p{opacity:.9;margin:0 0 22px}
+  .cta .btn{background:#fff;color:var(--accent)}
+
+  footer.site{padding:32px 0;color:var(--muted);font-size:.88rem;border-top:1px solid var(--line)}
+  footer.site .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+  .mobile-book{display:none}
+  @media (max-width:760px){
+    .mobile-book{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:30;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+    footer.site{padding-bottom:90px}
+  }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="#top" class="brand">Modern Haven Newark</a>
+    <nav>
+      <a href="#photos">Photos</a>
+      <a href="#about">The home</a>
+      <a href="#location">Location</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#book" class="btn btn-primary">Check dates</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <img class="bg" src="photos/photo-01.jpg" alt="Living room of the apartment">
+  <div class="wrap">
+    <div class="eyebrow" style="color:#ffd9a0">Newark, New Jersey</div>
+    <h1>Stylish 3BR retreat near EWR &amp; NYC</h1>
+    <p>A modern, spotless home base for families, flight crews, traveling professionals and digital nomads. 7 minutes from Newark Liberty Airport, 10 from Newark Penn Station.</p>
+    <div class="chips">
+      <span class="chip rating"><span class="star">★</span> 4.91 · Airbnb reviews</span>
+      <span class="chip">3 bedrooms</span><span class="chip">2 baths</span><span class="chip">Sleeps 6</span><span class="chip">In-unit laundry</span>
+    </div>
+    <a href="#book" class="btn btn-primary">Check availability</a>
+  </div>
+</section>
+
+<section id="book">
+  <div class="wrap book-grid">
+    <div>
+      <div class="eyebrow">Book your stay</div>
+      <h2>Choose your dates, then book where you prefer</h2>
+      <p style="color:var(--muted)">Pick your dates and number of guests. Each button opens this home on that platform with your dates filled in. You confirm and pay there, with that platform's guest protection.</p>
+      <div class="form" role="group" aria-label="Trip details">
+        <div><label for="ci">Check-in</label><input type="date" id="ci"></div>
+        <div><label for="co">Check-out</label><input type="date" id="co"></div>
+        <div class="guests"><label for="g">Guests</label>
+          <select id="g"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></div>
+        <div class="nights" id="nights" aria-live="polite"></div>
+      </div>
+    </div>
+    <div class="platforms">
+      <div class="pcard" id="p-airbnb">
+        <h3>Airbnb <span class="tag">Best for your dates</span></h3>
+        <p>Short stays and weekends · ★ 4.91 from guest reviews</p>
+        <a class="btn b-airbnb" id="l-airbnb" target="_blank" rel="noopener" href="https://www.airbnb.com/rooms/1547208645586471278">Book on Airbnb ↗</a>
+      </div>
+      <div class="pcard" id="p-vrbo">
+        <h3>Vrbo <span class="tag">Best for your dates</span></h3>
+        <p>Family trips and short stays</p>
+        <a class="btn b-vrbo" id="l-vrbo" target="_blank" rel="noopener" href="https://www.vrbo.com/5101882">Book on Vrbo ↗</a>
+      </div>
+      <div class="pcard" id="p-ff">
+        <h3>Furnished Finder <span class="tag">Best for your dates</span></h3>
+        <p>Stays of 1 month or more · from $4,000/month, utilities included</p>
+        <a class="btn b-ff" id="l-ff" target="_blank" rel="noopener" href="https://www.furnishedfinder.com/property/964339_1">Book on Furnished Finder ↗</a>
+      </div>
+      <p class="fine">Prices, fees and availability are set on each platform. Furnished Finder opens the listing without dates; pick them there.</p>
+    </div>
+  </div>
+</section>
+
+<section id="photos">
+  <div class="wrap">
+    <div class="eyebrow">Photos</div>
+    <h2>Take a look around</h2>
+    <div class="gallery" id="gallery"></div>
+  </div>
+</section>
+
+<div class="lightbox" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button class="lb-btn lb-close" aria-label="Close">×</button>
+  <button class="lb-btn lb-prev" aria-label="Previous photo">‹</button>
+  <img id="lb-img" alt="">
+  <button class="lb-btn lb-next" aria-label="Next photo">›</button>
+  <div class="lb-count" id="lb-count"></div>
+</div>
+
+<section id="about" style="background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap two">
+    <div>
+      <div class="eyebrow">The home</div>
+      <h2>Welcome to a modern haven</h2>
+      <p>Your home base in the heart of Newark. Whether you're a family on vacation, a flight crew between journeys, or a digital nomad looking for a comfortable, connected place to work and unwind, this modern 3-bedroom apartment is designed with your lifestyle in mind.</p>
+      <p>You're 7 minutes from Newark Liberty International Airport and 10 minutes from Newark Penn Station, with easy access to New York City, major highways and public transit.</p>
+      <div class="facts">
+        <div class="fact"><b>3</b><span>Bedrooms</span></div>
+        <div class="fact"><b>2</b><span>Bathrooms</span></div>
+        <div class="fact"><b>6</b><span>Guests</span></div>
+        <div class="fact"><b>7</b><span>Min to EWR</span></div>
+      </div>
+    </div>
+    <div>
+      <h3>Where you'll sleep</h3>
+      <ul class="beds">
+        <li>Bedroom 1 <span>King bed</span></li>
+        <li>Bedroom 2 <span>Queen bed</span></li>
+        <li>Bedroom 3 <span>Queen bed</span></li>
+        <li>Bathrooms <span>2 private, rain shower</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap" style="margin-top:40px">
+    <h3>What this place offers</h3>
+    <ul class="amen">
+      <li>Fast Wi-Fi</li><li>Dedicated workspace</li><li>Full kitchen</li><li>Dishwasher</li>
+      <li>Full-size fridge &amp; microwave</li><li>Washer &amp; dryer in unit</li><li>Air conditioning</li><li>Heating</li>
+      <li>Smart TV</li><li>Linens &amp; bath essentials</li><li>Hair dryer &amp; iron</li><li>Free street parking</li>
+      <li>Storage space</li><li>Gated property</li><li>Security alarm</li><li>Smoke &amp; CO detectors</li>
+    </ul>
+  </div>
+</section>
+
+<section id="location">
+  <div class="wrap">
+    <div class="eyebrow">Location</div>
+    <h2>Close to the airport, trains and the city</h2>
+    <p style="color:var(--muted);max-width:60ch">A quiet residential spot near Weequahic Park, with quick access to EWR, NJ Transit and PATH trains into Manhattan. Exact address is shared after booking.</p>
+    <div class="loc" style="margin-top:24px">
+      <div><b>7 min</b>Newark Liberty International Airport (EWR)</div>
+      <div><b>10 min</b>Newark Penn Station: NJ Transit, Amtrak &amp; PATH to NYC</div>
+      <div><b>2 min</b>Weequahic Park, golf course &amp; lake</div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" style="background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="eyebrow">Guest reviews</div>
+    <h2>★ 4.91 from guests on Airbnb</h2>
+    <div class="reviews">
+      <blockquote><div class="stars">★★★★★</div><p>“Dayo is an excellent host, always attentive, and it's a very comfortable place to stay. It's spacious, clean, and we felt very comfortable.”</p><footer>Cristian · stayed with kids</footer></blockquote>
+      <blockquote><div class="stars">★★★★★</div><p>“The place was very clean and cozy. Close to the highway. The host welcomed me upon my arrival and my departure.”</p><footer>Brendon · group trip</footer></blockquote>
+      <blockquote><div class="stars">★★★★★</div><p>“The place was clean and spacious and exactly how it described. If I come back I definitely will look for this spot again.”</p><footer>Ron · a few nights</footer></blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="rules">
+  <div class="wrap">
+    <div class="eyebrow">Good to know</div>
+    <h2>House rules</h2>
+    <ul class="rules">
+      <li>Check-in after 3:00 PM · check-out before 11:00 AM</li>
+      <li>Minimum age to book: 18; children welcome</li>
+      <li>No smoking, no pets, no parties or events</li>
+      <li>Before leaving: strip used beds, gather towels, take out the trash</li>
+      <li>Turn off lights, lock the doors and return the keys</li>
+      <li>Monthly stays (Furnished Finder): 1-month minimum, utilities included</li>
+    </ul>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="cta">
+      <h2>Ready when you are</h2>
+      <p>Check your dates on Airbnb, Vrbo or Furnished Finder.</p>
+      <a href="#book" class="btn">Choose dates</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <span>© <span id="yr"></span> Modern Haven Newark · Newark, NJ</span>
+    <span>Bookings are made and paid on Airbnb, Vrbo or Furnished Finder.</span>
+  </div>
+</footer>
+
+<a href="#book" class="btn btn-primary mobile-book">Check availability</a>
+
+<script>
+const LISTINGS = {
+  airbnb: "https://www.airbnb.com/rooms/1547208645586471278",
+  vrbo:   "https://www.vrbo.com/5101882",
+  ff:     "https://www.furnishedfinder.com/property/964339_1"
+};
+const photos = Array.from({length: 16}, (_, i) => `photos/photo-${String(i + 1).padStart(2, "0")}.jpg`);
+
+// gallery
+const gal = document.getElementById("gallery");
+photos.slice(0, 9).forEach((src, i) => {
+  const b = document.createElement("button");
+  b.setAttribute("aria-label", "Open photo " + (i + 1));
+  b.innerHTML = `<img loading="lazy" src="${src}" alt="Apartment photo ${i + 1}">`;
+  b.onclick = () => openLb(i);
+  gal.appendChild(b);
+});
+const lb = document.getElementById("lb"), lbImg = document.getElementById("lb-img"), lbCount = document.getElementById("lb-count");
+let cur = 0;
+function show(i){ cur = (i + photos.length) % photos.length; lbImg.src = photos[cur]; lbCount.textContent = (cur + 1) + " / " + photos.length; }
+function openLb(i){ show(i); lb.classList.add("open"); }
+function closeLb(){ lb.classList.remove("open"); }
+lb.querySelector(".lb-close").onclick = closeLb;
+lb.querySelector(".lb-prev").onclick = () => show(cur - 1);
+lb.querySelector(".lb-next").onclick = () => show(cur + 1);
+lb.onclick = e => { if (e.target === lb) closeLb(); };
+document.addEventListener("keydown", e => {
+  if (!lb.classList.contains("open")) return;
+  if (e.key === "Escape") closeLb();
+  if (e.key === "ArrowLeft") show(cur - 1);
+  if (e.key === "ArrowRight") show(cur + 1);
+});
+
+// booking links
+const ci = document.getElementById("ci"), co = document.getElementById("co"), g = document.getElementById("g");
+const iso = d => d.toISOString().slice(0, 10);
+const today = new Date(); ci.min = iso(today);
+function update(){
+  if (ci.value) { const m = new Date(ci.value); m.setDate(m.getDate() + 1); co.min = iso(m); }
+  const a = ci.value, b = co.value, n = g.value;
+  const valid = a && b && b > a;
+  const nights = valid ? Math.round((new Date(b) - new Date(a)) / 864e5) : 0;
+  const air = new URL(LISTINGS.airbnb), vr = new URL(LISTINGS.vrbo);
+  air.searchParams.set("adults", n); vr.searchParams.set("adults", n);
+  if (valid) {
+    air.searchParams.set("check_in", a); air.searchParams.set("check_out", b);
+    vr.searchParams.set("chkin", a); vr.searchParams.set("chkout", b);
+  }
+  document.getElementById("l-airbnb").href = air;
+  document.getElementById("l-vrbo").href = vr;
+  document.getElementById("nights").textContent = valid
+    ? `${nights} night${nights > 1 ? "s" : ""} · ${n} guest${n > 1 ? "s" : ""}` + (nights >= 30 ? " · a monthly stay: Furnished Finder is usually the best value" : "")
+    : (a && b ? "Check-out must be after check-in." : "");
+  ["p-airbnb", "p-vrbo", "p-ff"].forEach(id => document.getElementById(id).classList.remove("recommended"));
+  if (valid) document.getElementById(nights >= 30 ? "p-ff" : "p-airbnb").classList.add("recommended");
+}
+[ci, co, g].forEach(el => el.addEventListener("change", update));
+update();
+document.getElementById("yr").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
