@@ -3,14 +3,109 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Modern Haven Newark · Stylish 3BR near EWR Airport & NYC</title>
-<meta name="description" content="Stylish 3-bedroom, 2-bath apartment in Newark, NJ. 7 minutes from Newark Liberty Airport, 10 minutes from Newark Penn Station. Book on Airbnb, Vrbo or Furnished Finder.">
+<title>Newark NJ 3-Bedroom Rental near EWR Airport & NYC | Modern Haven Newark</title>
+<meta name="description" content="Stylish 3-bedroom, 2-bath furnished rental in Newark, NJ, 7 minutes from Newark Liberty Airport (EWR) and 10 minutes from Newark Penn Station. Short and monthly stays. Book on Airbnb, Vrbo or Furnished Finder.">
 <meta property="og:title" content="Modern Haven Newark · Stylish 3BR near EWR & NYC">
 <meta property="og:description" content="3 bedrooms · 2 baths · sleeps 6 · 7 min to EWR. Rated 10/10 Exceptional on Vrbo.">
 <meta property="og:image" content="https://modernhavennewark.com/photos/photo-01.jpg">
 <meta property="og:url" content="https://modernhavennewark.com/">
 <meta property="og:type" content="website">
 <link rel="canonical" href="https://modernhavennewark.com/">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "VacationRental",
+ "name": "Modern Haven Newark",
+ "url": "https://modernhavennewark.com/",
+ "description": "Stylish 3-bedroom, 2-bath rental in Newark, NJ, 7 minutes from Newark Liberty International Airport and 10 minutes from Newark Penn Station.",
+ "image": [
+  "https://modernhavennewark.com/photos/photo-01.jpg",
+  "https://modernhavennewark.com/photos/photo-02.jpg",
+  "https://modernhavennewark.com/photos/photo-03.jpg",
+  "https://modernhavennewark.com/photos/photo-04.jpg",
+  "https://modernhavennewark.com/photos/photo-05.jpg",
+  "https://modernhavennewark.com/photos/photo-06.jpg"
+ ],
+ "telephone": "+1-848-999-4056",
+ "address": {
+  "@type": "PostalAddress",
+  "addressLocality": "Newark",
+  "addressRegion": "NJ",
+  "addressCountry": "US"
+ },
+ "checkinTime": "15:00",
+ "checkoutTime": "11:00",
+ "petsAllowed": false,
+ "containsPlace": {
+  "@type": "Accommodation",
+  "additionalType": "EntirePlace",
+  "numberOfBedrooms": 3,
+  "numberOfBathroomsTotal": 2,
+  "occupancy": {
+   "@type": "QuantitativeValue",
+   "maxValue": 6
+  },
+  "amenityFeature": [
+   {
+    "@type": "LocationFeatureSpecification",
+    "name": "Wi-Fi",
+    "value": true
+   },
+   {
+    "@type": "LocationFeatureSpecification",
+    "name": "Kitchen",
+    "value": true
+   },
+   {
+    "@type": "LocationFeatureSpecification",
+    "name": "Washer",
+    "value": true
+   },
+   {
+    "@type": "LocationFeatureSpecification",
+    "name": "Dryer",
+    "value": true
+   },
+   {
+    "@type": "LocationFeatureSpecification",
+    "name": "Air conditioning",
+    "value": true
+   },
+   {
+    "@type": "LocationFeatureSpecification",
+    "name": "Heating",
+    "value": true
+   },
+   {
+    "@type": "LocationFeatureSpecification",
+    "name": "Dedicated workspace",
+    "value": true
+   },
+   {
+    "@type": "LocationFeatureSpecification",
+    "name": "Free street parking",
+    "value": true
+   },
+   {
+    "@type": "LocationFeatureSpecification",
+    "name": "Smart TV",
+    "value": true
+   },
+   {
+    "@type": "LocationFeatureSpecification",
+    "name": "Dishwasher",
+    "value": true
+   }
+  ]
+ },
+ "sameAs": [
+  "https://www.airbnb.com/rooms/1547208645586471278",
+  "https://www.vrbo.com/5101882",
+  "https://www.furnishedfinder.com/property/964339_1"
+ ]
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -162,7 +257,7 @@
 </header>
 
 <section class="hero" id="top">
-  <img class="bg" src="photos/photo-01.jpg" alt="Living room of the apartment">
+  <img class="bg" src="photos/photo-01.jpg" alt="Living room of Modern Haven Newark, a 3-bedroom rental near EWR airport" fetchpriority="high">
   <div class="wrap">
     <div class="eyebrow" style="color:#ffd9a0">Newark, New Jersey</div>
     <h1>Stylish 3BR retreat near EWR &amp; NYC</h1>
@@ -343,13 +438,14 @@ const LISTINGS = {
   ff:     "https://www.furnishedfinder.com/property/964339_1"
 };
 const photos = Array.from({length: 16}, (_, i) => `photos/photo-${String(i + 1).padStart(2, "0")}.jpg`);
+const ALTS = ["Living room with sofas and smart TV", "Kitchen with island, stainless appliances and bar stools", "King bedroom", "Open living and kitchen area", "Queen bedroom", "Third bedroom with queen bed", "Dedicated workspace with desk and chair", "Night view of the NYC skyline", "Bathroom with shower and tub", "Living room sofa", "Kitchen", "Queen bedroom with closet", "Queen bedroom", "Second bathroom", "Workspace", "Exterior at night"];
 
 // gallery
 const gal = document.getElementById("gallery");
 photos.slice(0, 9).forEach((src, i) => {
   const b = document.createElement("button");
   b.setAttribute("aria-label", "Open photo " + (i + 1));
-  b.innerHTML = `<img loading="lazy" src="${src}" alt="Apartment photo ${i + 1}">`;
+  b.innerHTML = `<img loading="lazy" src="${src}" alt="${ALTS[i]} – Modern Haven Newark rental">`;
   b.onclick = () => openLb(i);
   gal.appendChild(b);
 });
